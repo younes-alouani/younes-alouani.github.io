@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f4f4f0" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#121514" media="(prefers-color-scheme:dark)">
+<meta name="description" content="Accès aux guides Workout et Brain training.">
+<title>Mes guides</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+:root{color-scheme:light dark;--bg:#f4f4f0;--card:#fff;--ink:#17201c;--muted:#646e69;--line:#e3e1da}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#121514;--card:#1b1f1d;--ink:#eceeed;--muted:#99a19d;--line:#2b302e}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:480px;margin:0 auto;padding:calc(48px + env(safe-area-inset-top)) 16px calc(32px + env(safe-area-inset-bottom))}
+h1{font-size:28px;line-height:1.2;letter-spacing:-.015em;margin:0 4px 24px}
+.card{display:flex;align-items:center;gap:16px;padding:16px;margin-bottom:12px;background:var(--card);border:1px solid var(--line);border-radius:20px;color:inherit;text-decoration:none}
+.card:hover{border-color:var(--muted)}
+.card:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.card img{flex:none;width:60px;height:60px;border-radius:14px}
+.card span{flex:1;min-width:0}
+.card b{display:block;font-size:18px;font-weight:650}
+.card small{display:block;font-size:14px;color:var(--muted)}
+.card svg{flex:none;width:20px;height:20px;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+  <h1>Mes guides</h1>
+  <a class="card" href="workout/">
+    <img src="workout/icon.svg" alt="" width="60" height="60">
+    <span><b>Workout</b><small>Musculation et échauffement</small></span>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+  </a>
+  <a class="card" href="brain-training/">
+    <img src="brain-training/icon.svg" alt="" width="60" height="60">
+    <span><b>Brain training</b><small>Programme de la semaine</small></span>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+  </a>
+</main>
+</body>
+</html>
